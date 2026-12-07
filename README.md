@@ -1,4 +1,4 @@
-<img width="1037" height="565" alt="image" src="https://github.com/user-attachments/assets/766301c1-7369-44f8-a1fa-437991604eff" /><H3>ENTER YOUR NAME</H3> Harshitha HV
+<H3>ENTER YOUR NAME</H3> Harshitha HV
 <H3>ENTER YOUR REGISTER NO.</H3> 212225230098
 <H3>EX. NO.5</H3>
 <H3>DATE:</H3> 
